@@ -1,27 +1,20 @@
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
 
-from database import SessionLocal
+from database import get_db
 from schemas.contact import ContactCreate, ContactResponse
 from crud.contact import create_contact, get_contacts
 
 router = APIRouter()
 
 
-def get_db():
-    db = SessionLocal()
-    try:
-        yield db
-    finally:
-        db.close()
-
-
 @router.post("/contact", response_model=ContactResponse)
-def contact(
+def create_contact_route(
     form: ContactCreate,
     db: Session = Depends(get_db)
 ):
     return create_contact(db, form)
+
 
 @router.get("/contact", response_model=list[ContactResponse])
 def read_contacts(db: Session = Depends(get_db)):

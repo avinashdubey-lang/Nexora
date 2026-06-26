@@ -17,10 +17,12 @@
     <div class="logo">NEXORA</div>
 
     <div class="nav-links">
-      <a href="#work">Work</a>
-      <a href="#services">Services</a>
-      <a href="#process">Process</a>
-    </div>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#work">Work</a>
+  <a href="#process">Process</a>
+  <a href="#contact">Contact</a>
+</div>
   </header>
 
   <!-- HERO -->
@@ -78,35 +80,36 @@
   </section>
 
   <!-- WORK -->
-  <section class="work" id="work">
-    <div class="work-container">
+<section class="work" id="work">
+  <div class="work-container">
 
-      <p class="section-tag">Our work</p>
+    <p class="section-tag">Our work</p>
 
-      <h2>Projects we’ve designed for real businesses</h2>
+    <h2>Projects we've built & shipped</h2>
 
-      <div class="work-grid">
-        <div class="work-card">
-          <div class="work-image"></div>
-          <h3>Fitness Studio Website</h3>
-          <p>Modern gym website with membership system.</p>
-        </div>
+    <div class="work-grid">
 
-        <div class="work-card">
-          <div class="work-image"></div>
-          <h3>Coaching Institute</h3>
-          <p>Lead-focused admission website.</p>
-        </div>
+      <div class="work-card">
+        <div class="work-image"></div>
+        <h3>SpendWise AI</h3>
+        <p>AI-powered expense tracking backend built with FastAPI & PostgreSQL.</p>
+      </div>
 
-        <div class="work-card">
-          <div class="work-image"></div>
-          <h3>Salon Booking Site</h3>
-          <p>WhatsApp booking integration system.</p>
-        </div>
+      <div class="work-card">
+        <div class="work-image"></div>
+        <h3>Stock Trading Bot</h3>
+        <p>Real-time market data engine with automated signal processing system.</p>
+      </div>
+
+      <div class="work-card">
+        <div class="work-image"></div>
+        <h3>Nexora Platform</h3>
+        <p>This website — a production-ready agency landing page with backend contact system.</p>
       </div>
 
     </div>
-  </section>
+  </div>
+</section>
 
   <!-- PROCESS -->
   <section class="process" id="process">
@@ -146,38 +149,24 @@
 
     <p class="section-tag">Contact</p>
 
-    <h2>Let's build something together</h2>
+    <h2>Let’s build something together</h2>
 
     <p class="subtext">
-      Tell us about your project and we'll get back to you shortly.
+      Have a project in mind? We usually respond within 24 hours.
     </p>
+
+    <div style="margin-top: 20px; color:#a1a1aa; font-size:14px;">
+      <p>Email: hello@nexora.com</p>
+      <p>Location: India</p>
+    </div>
 
     <form id="contactForm" class="contact-form">
 
-      <input
-        type="text"
-        name="name"
-        placeholder="Your Name"
-        required
-      >
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="6" placeholder="Tell us about your project..." required></textarea>
 
-      <input
-        type="email"
-        name="email"
-        placeholder="Your Email"
-        required
-      >
-
-      <textarea
-        name="message"
-        rows="6"
-        placeholder="Tell us about your project..."
-        required
-      ></textarea>
-
-      <button type="submit" class="btn primary">
-        Send Message
-      </button>
+      <button type="submit" class="btn primary">Send Message</button>
 
     </form>
 
@@ -186,7 +175,15 @@
 </section>
 
 <footer class="footer">
-  <p>© 2026 Nexora. All rights reserved.</p>
+  <div style="max-width:1000px;margin:auto;">
+    <h3 style="color:white; margin-bottom:10px;">NEXORA</h3>
+    <p>Building clean, fast, and scalable digital experiences.</p>
+    <p style="margin-top:10px;">hello@nexora.com</p>
+
+    <p style="margin-top:30px; color:#666;">
+      © 2026 Nexora. All rights reserved.
+    </p>
+  </div>
 </footer>
 <script src="script.js"></script>
 </body>
